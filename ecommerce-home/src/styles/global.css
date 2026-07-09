@@ -1,0 +1,68 @@
+/* ============== 新国潮全局样式 ============== */
+:root {
+  --paper:    #F2E8D5;  /* 宣纸米黄 */
+  --paper-2:  #E8DCC0;  /* 旧宣纸 */
+  --paper-3:  #FAF3E0;  /* 浅宣纸 */
+  --red:      #B71C1C;  /* 中国红 */
+  --red-2:    #8B0000;  /* 深红 */
+  --red-soft: #D04A4A;  /* 软红 */
+  --ink:      #1A1A1A;  /* 墨色 */
+  --ink-2:    #3E3E3E;
+  --ink-3:    #6E6E6E;
+  --gold:     #B8860B;  /* 古金 */
+  --gold-2:   #D4A017;  /* 亮金 */
+  --serif:    'Noto Serif SC', '宋体', SimSun, serif;
+  --sans:     'Noto Sans SC', '黑体', 'Microsoft YaHei', sans-serif;
+  --hand:     'Ma Shan Zheng', 'Noto Serif SC', serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  font-family: var(--sans);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(183, 28, 28, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(184, 134, 11, 0.04) 0%, transparent 50%),
+    var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 宣纸纹理 */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(139, 0, 0, 0.025) 0%, transparent 1%),
+    radial-gradient(circle at 50% 30%, rgba(0, 0, 0, 0.02) 0%, transparent 0.8%),
+    radial-gradient(circle at 80% 60%, rgba(139, 0, 0, 0.02) 0%, transparent 1%),
+    radial-gradient(circle at 30% 80%, rgba(0, 0, 0, 0.018) 0%, transparent 0.8%),
+    radial-gradient(circle at 70% 90%, rgba(184, 134, 11, 0.03) 0%, transparent 0.6%);
+  background-size: 200px 200px, 150px 150px, 180px 180px, 220px 220px, 160px 160px;
+  z-index: 0;
+}
+
+#app {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+/* ============== 回字纹 (顶部 + 底部) ============== */
+.meander {
+  height: 22px;
+  background:
+    repeating-linear-gradient(90deg,
+      var(--red) 0, var(--red) 10px,
+      var(--paper-2) 10px, var(--paper-2) 14px,
+      var(--red) 14px, var(--red) 18px,
+      var(--paper-2) 18px, var(--paper-2) 28px),
+    var(--paper-2);
+  border-top: 2px solid var(--red-2);
+  border-bottom: 2px solid var(--red-2);
+  box-shadow: inset 0 1px 0 rgba(184, 134, 11, 0.35), inset 0 -1px 0 rgba(184, 134, 11, 0.35);
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(python -m playwright install chromium)",
+      "Bash(python pra_verify.py)",
+      "Bash(node server.js)",
+      "Bash(curl -s -o /dev/null -w \"3001 HTTP %{http_code}\\\\n\" http://localhost:3001/api/health)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(curl -s \"http://localhost:3001/api/products/search?q=%E5%8C%97%E6%AC%A7\")",
+      "Bash(curl -s \"http://localhost:5173/\" -o /dev/null -w \"vite status: %{http_code}\\\\n\")",
+      "Bash(curl -s \"http://localhost:3001/api/products?keyword=%E5%8C%97%E6%AC%A7&category=jingxuan\")",
+      "Bash(curl -s \"http://localhost:3001/api/products?keyword=%E5%8C%97%E6%AC%A7&category=shenghuo\")",
+      "Bash(TARGET_URL=\"http://localhost:5173/#/search?q=%E5%8C%97%E6%AC%A7&category=all\" OUT_DIR=\"./shots-search\" WIDTH=1280 HEIGHT=900 node *)",
+      "Bash(curl -s \"http://localhost:3001/api/products/search?q=%E8%8C%B6%E5%85%B7\")",
+      "Bash(curl -s \"http://localhost:3001/api/products?keyword=%E8%8C%B6%E5%85%B7\")",
+      "Bash(curl -s -o /dev/null -w \"5173=%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"3001=%{http_code}\\\\n\" http://localhost:3001/api/health)"
+    ]
+  }
+}
